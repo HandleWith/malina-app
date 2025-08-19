@@ -1,5 +1,6 @@
 import { ArrowRight, Star } from "lucide-react"
 import { UiButton } from "./ui"
+import Image from "next/image"
 
 export function HeroSection() {
   return (
@@ -64,7 +65,7 @@ export function HeroSection() {
           {/* Image */}
           <div className="relative">
             <div className="relative rounded-2xl overflow-hidden shadow-2xl">
-              <img
+              <Image
                 src="/happy-children-swimming.png"
                 alt="Дети учатся плавать с инструктором"
                 className="w-full h-[600px] object-cover"

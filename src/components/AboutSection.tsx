@@ -1,5 +1,6 @@
 import { CheckCircle, Award, Heart, Shield } from "lucide-react"
 import { UiBadge } from "./ui"
+import Image from "next/image"
 
 const features = [
   {
@@ -70,7 +71,7 @@ export function AboutSection() {
           {/* Image and achievements */}
           <div className="space-y-8">
             <div className="relative">
-              <img
+              <Image
                 src="/swimming-lesson.png"
                 alt="Инструктор обучает детей плаванию"
                 className="w-full h-[400px] object-cover rounded-2xl shadow-xl"

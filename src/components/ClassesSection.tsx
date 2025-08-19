@@ -1,5 +1,6 @@
 import { Users, Clock, MapPin } from "lucide-react"
 import { UiBadge, UiButton, UiCard, UiCardContent, UiCardDescription, UiCardHeader, UiCardTitle } from "./ui"
+import Image from "next/image"
 
 const classes = [
   {
@@ -53,7 +54,7 @@ export function ClassesSection() {
           {classes.map((classItem, index) => (
             <UiCard key={index} className="group hover:shadow-xl transition-all duration-300 border-border bg-card">
               <div className="relative overflow-hidden rounded-t-lg">
-                <img
+                <Image
                   src={classItem.image || "/placeholder.svg"}
                   alt={classItem.title}
                   className="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300"

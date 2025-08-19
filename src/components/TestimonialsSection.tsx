@@ -5,6 +5,7 @@ import { UiCard, UiCardContent } from "@/components/ui"
 import { UiBadge } from "@/components/ui"
 import { UiButton } from "@/components/ui"
 import { ChevronLeft, ChevronRight, Star, Quote } from "lucide-react"
+import Image from "next/image"
 
 const testimonials = [
   {
@@ -75,11 +76,11 @@ export function TestimonialsSection() {
               </div>
 
               <blockquote className="text-xl lg:text-2xl text-card-foreground leading-relaxed mb-8 font-serif">
-                "{testimonials[currentIndex].text}"
+                {`"${testimonials[currentIndex].text}"`}
               </blockquote>
 
               <div className="flex items-center space-x-4">
-                <img
+                <Image
                   src={testimonials[currentIndex].image || "/placeholder.svg"}
                   alt={testimonials[currentIndex].name}
                   className="w-16 h-16 rounded-full object-cover"
@@ -138,7 +139,7 @@ export function TestimonialsSection() {
             >
               <UiCardContent className="p-4">
                 <div className="flex items-center space-x-3 mb-3">
-                  <img
+                  <Image
                     src={testimonial.image || "/placeholder.svg"}
                     alt={testimonial.name}
                     className="w-10 h-10 rounded-full object-cover"
