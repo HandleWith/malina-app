@@ -11,7 +11,7 @@ const classes = [
     location: "Аквапарк Фристайл",
     price: "25 BYN",
     features: ["Игровая методика", "Родители могут присутствовать", "Специальные игрушки"],
-    image: "./toddlers-swimming.png",
+    image: "/toddlers-swimming.png",
   },
   {
     title: "Дошкольники (5-7 лет)",
@@ -21,7 +21,7 @@ const classes = [
     location: "ул. Харьковская 8",
     price: "30 BYN",
     features: ["Кроль и брасс", "Прыжки в воду", "Подводное плавание"],
-    image: "./preschool-swimming-lesson.png",
+    image: "/preschool-swimming-lesson.png",
   },
   {
     title: "Школьники (7-12 лет)",
@@ -31,7 +31,7 @@ const classes = [
     location: "ул. Харьковская 8",
     price: "35 BYN",
     features: ["Все стили плавания", "Техника поворотов", "Соревновательная подготовка"],
-    image: "./children-competitive-swimming.png",
+    image: "/children-competitive-swimming.png",
   },
 ]
 
